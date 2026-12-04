@@ -14,8 +14,8 @@ redirect_from:
   <img class="profile-photo" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}"
        alt="Portrait of {{ site.author.name }}" width="576" height="768" fetchpriority="high">
   <div class="profile-intro">
-    <p class="research-question">What should a language model compute now to reason better later?</p>
-    <p>I started with latent reasoning. I now want to understand how pretraining can teach models to reuse their internal states, using looped Transformers to study when that reuse helps.</p>
+    <p class="research-summary">I study how foundation models learn to use computation and memory for reasoning.</p>
+    <p>I work with <a href="https://ai.ruc.edu.cn/GSAI_HOME/FACULTYn/RuihuaSong/698c41551ecb4629a3df64b648881b8d.htm">Prof. Ruihua Song</a> at <a href="https://ruc-aimind.github.io/">AIMIND Lab</a> and collaborate with <a href="https://unimore.unifind.cineca.it/resource/person/245898?language=en_US">Prof. Enver Sangineto</a> at the University of Modena and Reggio Emilia.</p>
     <ul class="link-row profile-links" aria-label="Contact and profiles">
       <li><a href="mailto:{{ site.author.email }}">Email</a></li>
       <li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>
@@ -24,16 +24,24 @@ redirect_from:
   </div>
 </section>
 
+<section class="home-section" id="research" aria-labelledby="research-heading">
+  <h2 id="research-heading">Research Interests</h2>
+  <div class="research-description">
+    <p>Solving a problem produces intermediate states that may remain useful after the answer is complete. My work asks how models can retain and reuse this information, and how training can help them learn when further computation is worth the cost.</p>
+    <p>I am also interested in how models assess their progress during generation and use that feedback to guide subsequent decisions. I study these questions through model design and controlled experiments, with attention to both reasoning quality and computational efficiency.</p>
+  </div>
+</section>
+
 <section class="home-section" id="publications" aria-labelledby="publications-heading">
-  <h2 id="publications-heading">Selected Publications</h2>
+  <h2 id="publications-heading">Selected Papers</h2>
   <article class="publication">
     <div class="publication-text">
       <p class="paper-meta">STAIR <span aria-hidden="true">&middot;</span> First author <span aria-hidden="true">&middot;</span> arXiv preprint, 2026</p>
       <h3><a href="https://arxiv.org/abs/2609.39394">Can Computation from Earlier Problems Help LLMs Solve New Ones?</a></h3>
       <p class="paper-authors"><strong>Jipei He</strong>, Wenhui Tan, Xiaoyi Yu, Enver Sangineto, Fiorenzo Parascandolo, Rita Cucchiara, Ruihua Song</p>
-      <p>STAIR learns to read attention states saved from earlier answers, keeping the backbone and the saved states fixed.</p>
-      <p>On AIME 2025 with Qwen3.5-4B, STAIR improves mean later-turn accuracy (Avg@4) by <strong>11.67 percentage points</strong> over the unmodified model with conversation history, using just <strong>12,288 trainable parameters</strong>.</p>
-      <ul class="link-row paper-links" aria-label="Paper links">
+      <p>STAIR learns to read attention states retained from earlier problems. The backbone and stored states remain frozen, with <strong>12,288 trainable parameters</strong> used to redirect attention to relevant history.</p>
+      <p>On AIME 2025 with Qwen3.5-4B, it improves mean later-turn accuracy (Avg@4) by <strong>11.67 percentage points</strong> over the unmodified model with conversation history.</p>
+      <ul class="link-row paper-links" aria-label="STAIR paper links">
         <li><a href="https://arxiv.org/abs/2609.39394">arXiv</a></li>
         <li><a href="https://arxiv.org/pdf/2609.39394">PDF</a></li>
         <li><a href="https://arxiv.org/html/2609.39394">HTML</a></li>
@@ -48,14 +56,19 @@ redirect_from:
       <figcaption>STAIR method and results &middot; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
     </figure>
   </article>
-</section>
-
-<section class="home-section" id="research" aria-labelledby="research-heading">
-  <h2 id="research-heading">Research Direction</h2>
-  <div class="research-description">
-    <p><strong>Looped Transformers</strong> let us vary how much computation happens between tokens without changing the parameter count. I want to understand when an extra step helps later predictions, even when the immediate token choice stays the same.</p>
-    <p>That puts the focus on <strong>pretraining</strong>: what kinds of dependencies in training data teach a model which intermediate states to keep and when to use them?</p>
-  </div>
+  <article class="publication publication-text-only">
+    <div class="publication-text">
+      <p class="paper-meta">JudiAct <span aria-hidden="true">&middot;</span> First author <span aria-hidden="true">&middot;</span> arXiv preprint, 2026</p>
+      <h3><a href="https://arxiv.org/abs/2611.28849">Guarding with Judgment: Learning to Intervene for Multimodal Safety</a></h3>
+      <p class="paper-authors"><strong>Jipei He</strong>, Cheng Cheng, Liuguo Wang, Zihan Wen, Changlin Yu, Wentao Song, Suyun Zhao</p>
+      <p>JudiAct uses source evidence and policy conditions to decide whether to allow, warn, review, or refuse a multimodal request. The work introduces the JudiBench benchmark and a corpus of 20,126 training audits.</p>
+      <ul class="link-row paper-links" aria-label="JudiAct paper links">
+        <li><a href="https://arxiv.org/abs/2611.28849">arXiv</a></li>
+        <li><a href="https://arxiv.org/pdf/2611.28849">PDF</a></li>
+        <li><a href="https://arxiv.org/html/2611.28849">HTML</a></li>
+      </ul>
+    </div>
+  </article>
 </section>
 
 <section class="home-section" id="experience" aria-labelledby="experience-heading">
