@@ -27,7 +27,7 @@ redirect_from:
 <section class="home-section" id="research" aria-labelledby="research-heading">
   <h2 id="research-heading">Research Interests</h2>
   <div class="research-description">
-    <p>I am interested in when additional computation helps a model solve a problem, and how information from earlier problems can support new ones. I also study how local generation decisions affect the coherence and progress of a longer reasoning process.</p>
+    <p>I am interested in when additional computation helps a model solve a problem, and how information from earlier problems can support new ones. In Reflective Decoding, I investigate how language models can monitor and guide their own generation trajectories to support coherent reasoning and progress toward a solution.</p>
     <p>Through from-scratch pretraining of looped Transformers and controlled inference experiments, I examine how these behaviors relate to task performance and computational cost.</p>
   </div>
 </section>
