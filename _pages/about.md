@@ -27,7 +27,8 @@ redirect_from:
 <section class="home-section" id="research" aria-labelledby="research-heading">
   <h2 id="research-heading">Research Interests</h2>
   <div class="research-description">
-    <p>I am interested in the foundations of reasoning and memory in language models, and in training and inference methods that use computation more effectively. I study these questions through controlled experiments, comparing model quality alongside training and inference costs.</p>
+    <p>I am interested in when additional computation helps a model solve a problem, and how information from earlier problems can support new ones. I also study how local generation decisions affect the coherence and progress of a longer reasoning process.</p>
+    <p>Through from-scratch pretraining and controlled inference experiments, I examine how these behaviors relate to task performance and computational cost.</p>
   </div>
 </section>
 
