@@ -27,8 +27,7 @@ redirect_from:
 <section class="home-section" id="research" aria-labelledby="research-heading">
   <h2 id="research-heading">Research Interests</h2>
   <div class="research-description">
-    <p>Solving a problem produces intermediate states that may remain useful after the answer is complete. My work asks how models can retain and reuse this information, and how training can help them learn when further computation is worth the cost.</p>
-    <p>I am also interested in how models assess their progress during generation and use that feedback to guide subsequent decisions. I study these questions through model design and controlled experiments, with attention to both reasoning quality and computational efficiency.</p>
+    <p>I am interested in the foundations of reasoning and memory in language models, and in training and inference methods that use computation more effectively. I study these questions through controlled experiments, comparing model quality alongside training and inference costs.</p>
   </div>
 </section>
 
