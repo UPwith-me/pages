@@ -92,6 +92,13 @@ redirect_from:
     <div class="experience-entry">
       <dt><time datetime="2026-04">Apr 2026</time></dt>
       <dd>
+        <p>Began working with <a href="https://jarviswang94.github.io/">Prof. Wenxuan Wang</a>, who guided my first steps in research.</p>
+        <p class="experience-affiliation">Department of Computer Science, Renmin University of China</p>
+      </dd>
+    </div>
+    <div class="experience-entry">
+      <dt><time datetime="2026-04">Apr 2026</time></dt>
+      <dd>
         <p>Joined <a href="https://ruc-aimind.github.io/">AIMIND Lab</a> as a research assistant, working with <a href="https://ai.ruc.edu.cn/GSAI_HOME/FACULTYn/RuihuaSong/698c41551ecb4629a3df64b648881b8d.htm">Prof. Ruihua Song</a>.</p>
         <p class="experience-affiliation">Gaoling School of Artificial Intelligence, Renmin University of China</p>
       </dd>
