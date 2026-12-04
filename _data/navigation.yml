@@ -1,10 +1,10 @@
 # Main navigation
 main:
-  - title: "Publications"
-    url: "/#publications"
-
   - title: "Research"
     url: "/#research"
+
+  - title: "Papers"
+    url: "/#publications"
 
   - title: "Experience"
     url: "/#experience"
