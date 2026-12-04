@@ -56,7 +56,7 @@ redirect_from:
       <figcaption>STAIR method and results &middot; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
     </figure>
   </article>
-  <article class="publication publication-text-only">
+  <article class="publication">
     <div class="publication-text">
       <p class="paper-meta">JudiAct <span aria-hidden="true">&middot;</span> First author <span aria-hidden="true">&middot;</span> arXiv preprint, 2026</p>
       <h3><a href="https://arxiv.org/abs/2611.28849">Guarding with Judgment: Learning to Intervene for Multimodal Safety</a></h3>
@@ -68,6 +68,14 @@ redirect_from:
         <li><a href="https://arxiv.org/html/2611.28849">HTML</a></li>
       </ul>
     </div>
+    <figure class="paper-figure">
+      <a href="{{ '/images/publications/judiact-v1-method.png' | relative_url }}" aria-label="View the full-size JudiAct method figure">
+        <img src="{{ '/images/publications/judiact-v1-method.png' | relative_url }}"
+             alt="JudiAct review generation, shared auditing, and two-stage training"
+             width="826" height="384" loading="lazy">
+      </a>
+      <figcaption><a href="https://arxiv.org/html/2611.28849v1#S4.F4">JudiAct method and training</a> &middot; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+    </figure>
   </article>
 </section>
 
