@@ -28,7 +28,7 @@ redirect_from:
   <h2 id="research-heading">Research Interests</h2>
   <div class="research-description">
     <p>I am interested in when additional computation helps a model solve a problem, and how information from earlier problems can support new ones. I also study how local generation decisions affect the coherence and progress of a longer reasoning process.</p>
-    <p>Through from-scratch pretraining and controlled inference experiments, I examine how these behaviors relate to task performance and computational cost.</p>
+    <p>Through from-scratch pretraining of looped Transformers and controlled inference experiments, I examine how these behaviors relate to task performance and computational cost.</p>
   </div>
 </section>
 
